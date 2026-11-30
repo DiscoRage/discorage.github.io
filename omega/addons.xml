@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="metadata.album.minimalist" name="Minimalist Album Scraper" version="0.2.0" provider-name="DiscoRage">
+<addon id="metadata.album.minimalist" name="Minimalist Album Scraper" version="0.2.1" provider-name="DiscoRage">
     <requires>
         <import addon="xbmc.python" version="3.0.1" />
         <import addon="xbmc.metadata" version="2.1.0" />
@@ -18,7 +18,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="metadata.artists.minimalist" name="Minimalist Artist Scraper" version="0.2.0" provider-name="DiscoRage">
+<addon id="metadata.artists.minimalist" name="Minimalist Artist Scraper" version="0.2.1" provider-name="DiscoRage">
     <requires>
         <import addon="xbmc.python" version="3.0.1" />
         <import addon="xbmc.metadata" version="2.1.0" />
